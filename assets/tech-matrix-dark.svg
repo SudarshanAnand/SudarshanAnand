@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 326" width="1200" height="326" fill="none">
+  <defs>
+    <style>
+      @keyframes barPulse {
+        0%, 100% { opacity: 0.72; }
+        50% { opacity: 1; }
+      }
+      @keyframes sweepGlow {
+        0% { transform: translateX(-260px); }
+        100% { transform: translateX(1240px); }
+      }
+      .bar-anim-1 { animation: barPulse 3s ease-in-out infinite; }
+      .bar-anim-2 { animation: barPulse 3s ease-in-out 0.6s infinite; }
+      .bar-anim-3 { animation: barPulse 3s ease-in-out 1.2s infinite; }
+      .sweep { animation: sweepGlow 6.5s ease-in-out infinite; }
+    </style>
+    <linearGradient id="sweep-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="card-clip">
+      <rect width="1200" height="326" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <rect width="1200" height="326" rx="22" fill="#09090b" stroke="#27272a" stroke-width="1.5"/>
+    <rect class="sweep" x="0" y="0" width="240" height="326" fill="url(#sweep-grad)"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="324" rx="21" stroke="#27272a" stroke-width="1.5"/>
+
+  <text x="34" y="38" fill="#a5b4fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.6">COMPLETE ENGINEERING MATRIX · 53 LINKEDIN SKILLS + EDGE AI &amp; COLOR LAB</text>
+
+  <!-- Card 1: Languages, Web & Databases -->
+  <g transform="translate(34, 58)">
+    <rect width="366" height="114" rx="16" fill="#111116" stroke="#27272a"/>
+    <text x="20" y="30" fill="#818cf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">01 · LANGUAGES, FULL-STACK &amp; DATA</text>
+    <text x="20" y="56" fill="#e4e4e7" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Python · TypeScript · JS · SQL</text>
+    <text x="20" y="79" fill="#a1a1aa" font-family="system-ui, sans-serif" font-size="12">Astro 7 · Node.js · Tailwind · PostgreSQL · Docker · Git</text>
+    <rect x="20" y="94" width="326" height="4" rx="2" fill="#18181b"/>
+    <rect class="bar-anim-1" x="20" y="94" width="302" height="4" rx="2" fill="#6366f1"/>
+  </g>
+
+  <!-- Card 2: Applied, Local & Edge AI -->
+  <g transform="translate(417, 58)">
+    <rect width="366" height="114" rx="16" fill="#111116" stroke="#27272a"/>
+    <text x="20" y="30" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">02 · LOCAL, EDGE &amp; GENERATIVE AI</text>
+    <text x="20" y="56" fill="#e4e4e7" font-family="system-ui, sans-serif" font-size="15" font-weight="700">PyTorch · LangChain · RAG · ONNX</text>
+    <text x="20" y="79" fill="#a1a1aa" font-family="system-ui, sans-serif" font-size="12">Local LLMs · LLMOps · Deep Learning · IS-Net · Kokoro TTS</text>
+    <rect x="20" y="94" width="326" height="4" rx="2" fill="#18181b"/>
+    <rect class="bar-anim-2" x="20" y="94" width="294" height="4" rx="2" fill="#0ea5e9"/>
+  </g>
+
+  <!-- Card 3: Color Science & Design Systems -->
+  <g transform="translate(800, 58)">
+    <rect width="366" height="114" rx="16" fill="#111116" stroke="#27272a"/>
+    <text x="20" y="30" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">03 · COLOR SCIENCE &amp; UI/UX SYSTEMS</text>
+    <text x="20" y="56" fill="#e4e4e7" font-family="system-ui, sans-serif" font-size="15" font-weight="700">OKLCH · APCA-W3 · Figma · DTCG</text>
+    <text x="20" y="79" fill="#a1a1aa" font-family="system-ui, sans-serif" font-size="12">Design Thinking (IITB) · Prototyping · WCAG 2.2 · SwiftUI</text>
+    <rect x="20" y="94" width="326" height="4" rx="2" fill="#18181b"/>
+    <rect class="bar-anim-3" x="20" y="94" width="310" height="4" rx="2" fill="#10b981"/>
+  </g>
+
+  <!-- Card 4: 2D / 3D Motion & Creative Engineering -->
+  <g transform="translate(34, 188)">
+    <rect width="558" height="114" rx="16" fill="#111116" stroke="#27272a"/>
+    <text x="20" y="30" fill="#c084fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">04 · 2D/3D MOTION GRAPHICS &amp; GENERATIVE VISUALS</text>
+    <text x="20" y="56" fill="#e4e4e7" font-family="system-ui, sans-serif" font-size="15.5" font-weight="700">Blender 3D · After Effects · Illustrator · ChromaSprites</text>
+    <text x="20" y="79" fill="#a1a1aa" font-family="system-ui, sans-serif" font-size="12">Premiere Pro · Generative Design · Animated SVG · Dynamic Edge SVG/PNG APIs</text>
+    <rect x="20" y="94" width="518" height="4" rx="2" fill="#18181b"/>
+    <rect class="bar-anim-2" x="20" y="94" width="456" height="4" rx="2" fill="#a855f7"/>
+  </g>
+
+  <!-- Card 5: Analytics, Cloud, Community & Polymath Foundations -->
+  <g transform="translate(608, 188)">
+    <rect width="558" height="114" rx="16" fill="#111116" stroke="#27272a"/>
+    <text x="20" y="30" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">05 · ANALYTICS, EDGE INFRA &amp; POLYMATH FOUNDATIONS</text>
+    <text x="20" y="56" fill="#e4e4e7" font-family="system-ui, sans-serif" font-size="15.5" font-weight="700">Cloudflare Workers · Power BI · Tableau · Discord API</text>
+    <text x="20" y="79" fill="#a1a1aa" font-family="system-ui, sans-serif" font-size="12">BITS Pilani (CS &amp; AI) · Perpetual Exchange (2020–24) · Blockchain &amp; Gaming Roots</text>
+    <rect x="20" y="94" width="518" height="4" rx="2" fill="#18181b"/>
+    <rect x="20" y="94" width="470" height="4" rx="2" fill="#f59e0b"/>
+  </g>
+</svg>

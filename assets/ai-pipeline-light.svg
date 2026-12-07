@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 236" width="1200" height="236" fill="none">
+  <defs>
+    <style>
+      @keyframes packetDash {
+        to { stroke-dashoffset: -48; }
+      }
+      @keyframes nodePulse {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+      .signal { animation: packetDash 1.8s linear infinite; }
+      .pulse-1 { animation: nodePulse 2.8s ease-in-out infinite; }
+      .pulse-2 { animation: nodePulse 2.8s ease-in-out 0.7s infinite; }
+      .pulse-3 { animation: nodePulse 2.8s ease-in-out 1.4s infinite; }
+      .pulse-4 { animation: nodePulse 2.8s ease-in-out 2.1s infinite; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="236" rx="22" fill="#fbfbfa" stroke="#e4e4e7" stroke-width="1.5"/>
+  <text x="34" y="38" fill="#4338ca" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.6">END-TO-END FULL-STACK AI, COLOR SCIENCE &amp; MOTION ARCHITECTURE</text>
+
+  <path d="M 284 128 C 304 108, 314 108, 334 128" stroke="#4f46e5" stroke-width="2" stroke-dasharray="6 6" class="signal"/>
+  <path d="M 578 128 C 598 108, 608 108, 628 128" stroke="#0284c7" stroke-width="2" stroke-dasharray="6 6" class="signal"/>
+  <path d="M 872 128 C 892 108, 902 108, 922 128" stroke="#059669" stroke-width="2" stroke-dasharray="6 6" class="signal"/>
+
+  <circle r="3.5" fill="#4f46e5">
+    <animateMotion dur="1.8s" repeatCount="indefinite" path="M 284 128 C 304 108, 314 108, 334 128"/>
+  </circle>
+  <circle r="3.5" fill="#0284c7">
+    <animateMotion dur="1.8s" begin="0.4s" repeatCount="indefinite" path="M 578 128 C 598 108, 608 108, 628 128"/>
+  </circle>
+  <circle r="3.5" fill="#059669">
+    <animateMotion dur="1.8s" begin="0.8s" repeatCount="indefinite" path="M 872 128 C 892 108, 902 108, 922 128"/>
+  </circle>
+
+  <g transform="translate(34, 62)">
+    <rect width="250" height="142" rx="16" fill="#ffffff" stroke="#d4d4d8"/>
+    <circle class="pulse-1" cx="228" cy="24" r="4" fill="#4f46e5"/>
+    <text x="20" y="29" fill="#4338ca" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">01 / LOCAL &amp; EDGE AI</text>
+    <text x="20" y="60" fill="#18181b" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">PyTorch, RAG &amp; ONNX</text>
+    <text x="20" y="86" fill="#52525b" font-family="system-ui, -apple-system, sans-serif" font-size="12.5">LangChain · Local LLMs · LLMOps</text>
+    <text x="20" y="106" fill="#52525b" font-family="system-ui, -apple-system, sans-serif" font-size="12.5">IS-Net Matting · Kokoro TTS</text>
+    <rect x="20" y="118" width="124" height="3" rx="1.5" fill="#4f46e5"/>
+  </g>
+
+  <g transform="translate(334, 62)">
+    <rect width="244" height="142" rx="16" fill="#ffffff" stroke="#d4d4d8"/>
+    <circle class="pulse-2" cx="222" cy="24" r="4" fill="#9333ea"/>
+    <text x="20" y="29" fill="#7e22ce" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">02 / PERCEPTUAL MATH</text>
+    <text x="20" y="60" fill="#18181b" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">Color &amp; Data Science</text>
+    <text x="20" y="86" fill="#52525b" font-family="system-ui, -apple-system, sans-serif" font-size="12.5">OKLCH · APCA-W3 · W3C DTCG</text>
+    <text x="20" y="106" fill="#52525b" font-family="system-ui, -apple-system, sans-serif" font-size="12.5">EDA · Power BI · Tableau · SQL</text>
+    <rect x="20" y="118" width="124" height="3" rx="1.5" fill="#9333ea"/>
+  </g>
+
+  <g transform="translate(628, 62)">
+    <rect width="244" height="142" rx="16" fill="#ffffff" stroke="#0284c7" stroke-opacity="0.5"/>
+    <circle class="pulse-3" cx="222" cy="24" r="4" fill="#0284c7"/>
+    <text x="20" y="29" fill="#0369a1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">03 / 2D, 3D &amp; DESIGN</text>
+    <text x="20" y="60" fill="#18181b" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">Visual &amp; Motion Craft</text>
+    <text x="20" y="86" fill="#52525b" font-family="system-ui, -apple-system, sans-serif" font-size="12.5">Figma · Illustrator · Blender 3D</text>
+    <text x="20" y="106" fill="#52525b" font-family="system-ui, -apple-system, sans-serif" font-size="12.5">After Effects · Animated SVG</text>
+    <rect x="20" y="118" width="124" height="3" rx="1.5" fill="#0284c7"/>
+  </g>
+
+  <g transform="translate(922, 62)">
+    <rect width="244" height="142" rx="16" fill="#ffffff" stroke="#059669" stroke-opacity="0.5"/>
+    <circle class="pulse-4" cx="222" cy="24" r="4" fill="#059669"/>
+    <text x="20" y="29" fill="#047857" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">04 / FULL-STACK SHIP</text>
+    <text x="20" y="60" fill="#18181b" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">Cloud, DB &amp; Edge APIs</text>
+    <text x="20" y="86" fill="#52525b" font-family="system-ui, -apple-system, sans-serif" font-size="12.5">Astro 7 · Node.js · PostgreSQL</text>
+    <text x="20" y="106" fill="#52525b" font-family="system-ui, -apple-system, sans-serif" font-size="12.5">Docker · CF Workers · Discord API</text>
+    <rect x="20" y="118" width="124" height="3" rx="1.5" fill="#059669"/>
+  </g>
+</svg>

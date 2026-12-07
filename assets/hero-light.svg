@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="1200" height="390" fill="none">
+  <defs>
+    <style>
+      @keyframes floatSlow {
+        0%, 100% { transform: translate(0px, 0px) scale(1); }
+        50% { transform: translate(-14px, 10px) scale(1.04); }
+      }
+      @keyframes pulseBeacon {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.4; transform: scale(1.45); }
+      }
+      @keyframes spinOrbit {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes dashFlow {
+        to { stroke-dashoffset: -120; }
+      }
+      .orb-float { animation: floatSlow 9s ease-in-out infinite; transform-origin: 960px 90px; }
+      .beacon-ring { animation: pulseBeacon 2.4s ease-in-out infinite; transform-origin: 82px 67px; }
+      .orbit-cw { animation: spinOrbit 26s linear infinite; transform-origin: 108px 168px; }
+      .orbit-ccw { animation: spinOrbit 18s linear infinite reverse; transform-origin: 108px 168px; }
+      .wave-flow { animation: dashFlow 3.6s linear infinite; }
+    </style>
+
+    <linearGradient id="bg-light" x1="0" y1="0" x2="1200" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fbfbfa"/>
+      <stop offset="55%" stop-color="#f4f4f2"/>
+      <stop offset="100%" stop-color="#fbfbfa"/>
+    </linearGradient>
+
+    <radialGradient id="glow-indigo-l" cx="84%" cy="22%" r="54%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#8b5cf6" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#fbfbfa" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glow-emerald-l" cx="14%" cy="88%" r="48%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#fbfbfa" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="name-grad-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#18181b"/>
+      <stop offset="60%" stop-color="#2d2b28"/>
+      <stop offset="100%" stop-color="#4338ca"/>
+    </linearGradient>
+
+    <linearGradient id="spectrum-grad-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="28%" stop-color="#9333ea"/>
+      <stop offset="56%" stop-color="#0284c7"/>
+      <stop offset="82%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+
+    <pattern id="grid-light" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#e4e4e7" stroke-opacity="0.7" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="390" rx="28" fill="url(#bg-light)"/>
+  <rect width="1200" height="390" rx="28" fill="url(#grid-light)"/>
+  <g class="orb-float">
+    <rect width="1200" height="390" rx="28" fill="url(#glow-indigo-l)"/>
+  </g>
+  <rect width="1200" height="390" rx="28" fill="url(#glow-emerald-l)"/>
+  <rect x="1" y="1" width="1198" height="388" rx="27" stroke="#e4e4e7" stroke-width="1.5"/>
+
+  <g>
+    <rect x="64" y="52" width="448" height="30" rx="15" fill="#ffffff" stroke="#d4d4d8" stroke-width="1"/>
+    <circle class="beacon-ring" cx="82" cy="67" r="6" fill="#059669" fill-opacity="0.30"/>
+    <circle cx="82" cy="67" r="3.8" fill="#059669"/>
+    <text x="97" y="71" fill="#2d2b28" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">5+ YRS · FULL-STACK AI ARCHITECT · ANALOGOUS COLORS</text>
+  </g>
+
+  <g>
+    <circle cx="108" cy="168" r="42" fill="#ffffff" stroke="#d4d4d8" stroke-width="1.2"/>
+    <g class="orbit-cw">
+      <circle cx="108" cy="168" r="35" stroke="url(#spectrum-grad-l)" stroke-width="1.6" stroke-dasharray="14 8"/>
+      <circle cx="143" cy="168" r="3.5" fill="#059669"/>
+    </g>
+    <g class="orbit-ccw">
+      <circle cx="108" cy="168" r="24" stroke="#4f46e5" stroke-opacity="0.7" stroke-width="1.2" stroke-dasharray="6 6"/>
+      <circle cx="108" cy="144" r="3" fill="#0284c7"/>
+    </g>
+    <polygon points="108,152 122,168 108,184 94,168" fill="#4f46e5" fill-opacity="0.16" stroke="#4338ca" stroke-width="1.5"/>
+    <circle cx="108" cy="168" r="4" fill="#18181b"/>
+  </g>
+
+  <text x="172" y="156" fill="url(#name-grad-l)" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="44" font-weight="800" letter-spacing="-1">Sudarshan Anand</text>
+  <rect x="556" y="128" width="128" height="28" rx="9" fill="#eef2ff" stroke="#6366f1" stroke-opacity="0.5"/>
+  <text x="620" y="146.5" text-anchor="middle" fill="#4338ca" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="800" letter-spacing="0.8">@SudarshanAnand</text>
+
+  <text x="172" y="192" fill="#2d2b28" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="500">Local &amp; Edge AI (PyTorch · ONNX · RAG · LLMOps) · Perceptual Color Science</text>
+  <text x="172" y="216" fill="#52525b" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="500">Python · TypeScript · Astro 7 · PostgreSQL · Docker · 2D/3D Motion</text>
+
+  <path d="M 64 252 Q 180 238, 296 252 T 528 252 T 760 252" stroke="url(#spectrum-grad-l)" stroke-width="3.5" stroke-linecap="round" opacity="0.28"/>
+  <path class="wave-flow" d="M 64 252 Q 180 238, 296 252 T 528 252 T 760 252" stroke="url(#spectrum-grad-l)" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="36 24"/>
+
+  <g transform="translate(64, 286)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">
+    <rect width="206" height="38" rx="10" fill="#ffffff" stroke="#d4d4d8"/>
+    <circle cx="18" cy="19" r="4" fill="#4f46e5"/>
+    <text x="32" y="23" fill="#2d2b28">BITS Pilani · CS &amp; AI</text>
+
+    <g transform="translate(220, 0)">
+      <rect width="214" height="38" rx="10" fill="#ffffff" stroke="#d4d4d8"/>
+      <circle cx="18" cy="19" r="4" fill="#0284c7"/>
+      <text x="32" y="23" fill="#2d2b28">38+ Live Web Studios</text>
+    </g>
+
+    <g transform="translate(448, 0)">
+      <rect width="256" height="38" rx="10" fill="#ffffff" stroke="#d4d4d8"/>
+      <circle cx="18" cy="19" r="4" fill="#059669"/>
+      <text x="32" y="23" fill="#2d2b28">Local AI · Full-Stack · 53 Skills</text>
+    </g>
+  </g>
+
+  <g transform="translate(812, 52)">
+    <rect width="324" height="272" rx="20" fill="#ffffff" stroke="#d4d4d8" stroke-width="1.3"/>
+
+    <rect x="16" y="16" width="292" height="40" rx="10" fill="#f4f4f5" stroke="#e4e4e7"/>
+    <circle cx="34" cy="36" r="4.5" fill="#059669"/>
+    <text x="48" y="40" fill="#18181b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">SYSTEMS TELEMETRY</text>
+    <text x="294" y="40" text-anchor="end" fill="#059669" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">ACTIVE</text>
+
+    <g transform="translate(16, 72)">
+      <rect width="52" height="54" rx="10" fill="#4f46e5"/>
+      <rect x="60" width="52" height="54" rx="10" fill="#7c3aed"/>
+      <rect x="120" width="52" height="54" rx="10" fill="#0ea5e9"/>
+      <rect x="180" width="52" height="54" rx="10" fill="#10b981"/>
+      <rect x="240" width="52" height="54" rx="10" fill="#f59e0b"/>
+      <rect y="49" width="292" height="5" rx="2.5" fill="url(#spectrum-grad-l)" opacity="0.75"/>
+    </g>
+
+    <rect x="16" y="142" width="292" height="114" rx="12" fill="#f8fafc" stroke="#e4e4e7"/>
+    <text x="30" y="166" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">FOUNDER &amp; ARCHITECT</text>
+    <text x="30" y="185" fill="#18181b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">analogouscolor.com · 5 MIT Libs</text>
+
+    <line x1="30" y1="199" x2="294" y2="199" stroke="#e4e4e7" stroke-width="1"/>
+
+    <text x="30" y="219" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">CORE STACK</text>
+    <text x="30" y="238" fill="#4338ca" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">Python · TS · PyTorch · ONNX · Postgres</text>
+  </g>
+</svg>

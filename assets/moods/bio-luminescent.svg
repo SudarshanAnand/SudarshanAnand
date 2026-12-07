@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="166" height="40" viewBox="0 0 166 40" fill="none">
+  <rect width="166" height="40" rx="10" fill="#09090b" stroke="#27272a"/>
+  <circle cx="16" cy="20" r="4.5" fill="#10b981"/>
+  <circle cx="24" cy="20" r="4.5" fill="#06b6d4"/>
+  <circle cx="32" cy="20" r="4.5" fill="#0f172a"/>
+  <text x="44" y="24" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8" font-weight="700">Bio-Luminescent</text>
+</svg>

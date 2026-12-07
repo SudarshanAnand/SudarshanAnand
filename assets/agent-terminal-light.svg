@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 226" width="1200" height="226" fill="none">
+  <defs>
+    <style>
+      @keyframes blinkCursor {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes revealLine {
+        0%, 8% { opacity: 0.45; }
+        25%, 100% { opacity: 1; }
+      }
+      .cursor { animation: blinkCursor 1s step-end infinite; }
+      .line-1 { animation: revealLine 4s ease-in-out infinite; }
+      .line-2 { animation: revealLine 4s ease-in-out 0.4s infinite; }
+      .line-3 { animation: revealLine 4s ease-in-out 0.8s infinite; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="226" rx="20" fill="#fbfbfa" stroke="#d4d4d8" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="40" rx="19" fill="#f4f4f5"/>
+  <line x1="1" y1="41" x2="1199" y2="41" stroke="#e4e4e7"/>
+  <circle cx="24" cy="21" r="5" fill="#ef4444" fill-opacity="0.85"/>
+  <circle cx="42" cy="21" r="5" fill="#f59e0b" fill-opacity="0.85"/>
+  <circle cx="60" cy="21" r="5" fill="#10b981" fill-opacity="0.85"/>
+  <text x="600" y="25" text-anchor="middle" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">agent-ready-profile · curl -s https://analogouscolor.com/.well-known/mcp.json</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5">
+    <text x="28" y="74" fill="#059669" font-weight="700">sudarshan@edge:~$</text>
+    <text x="178" y="74" fill="#18181b">whoami --mode=architect --format=json</text>
+
+    <text class="line-1" x="28" y="106" fill="#4338ca">{ "name": "Sudarshan Anand", "experience_years": "5+", "degree": "CS &amp; AI @ BITS Pilani",</text>
+    <text class="line-2" x="28" y="132" fill="#0369a1">  "ai_stack": ["PyTorch", "LangChain", "RAG", "Local LLMs", "LLMOps", "ONNX Web", "Kokoro"],</text>
+    <text class="line-3" x="28" y="158" fill="#047857">  "build": ["Python", "TypeScript", "PostgreSQL", "Docker", "Astro 7", "Blender 3D", "Figma"] }</text>
+
+    <text x="28" y="196" fill="#059669" font-weight="700">sudarshan@edge:~$</text>
+    <text x="178" y="196" fill="#52525b">ready for high-leverage AI systems &amp; collaborations</text>
+    <rect class="cursor" x="612" y="182" width="9" height="17" rx="1.5" fill="#059669"/>
+  </g>
+</svg>

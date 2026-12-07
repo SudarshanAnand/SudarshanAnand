@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="166" height="40" viewBox="0 0 166 40" fill="none">
+  <rect width="166" height="40" rx="10" fill="#09090b" stroke="#27272a"/>
+  <circle cx="16" cy="20" r="4.5" fill="#fbfbfa"/>
+  <circle cx="24" cy="20" r="4.5" fill="#d97706"/>
+  <circle cx="32" cy="20" r="4.5" fill="#2d2b28"/>
+  <text x="44" y="24" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8" font-weight="700">Editorial Paper</text>
+</svg>
