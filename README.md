@@ -3,20 +3,14 @@
 <a href="https://analogouscolor.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <img alt="Sudarshan Anand — Full-Stack AI Systems Architect, Edge AI, Perceptual Color Science & 3D Motion" src="./assets/hero-light.svg" width="100%">
+    <img alt="Sudarshan Anand — Full-Stack AI Systems Architect, Local AI, Perceptual Color Science & 3D Motion" src="./assets/hero-light.svg" width="100%">
   </picture>
 </a>
 
 <br /><br />
 
 <p>
-  <a href="https://www.linkedin.com/in/sudarshanx/"><img src="./assets/badges/linkedin.svg" alt="LinkedIn — Sudarshan Anand" /></a>
-  &nbsp;
-  <a href="https://x.com/Sudarshan_X"><img src="./assets/badges/x.svg" alt="X — @Sudarshan_X" /></a>
-  &nbsp;
-  <a href="https://analogouscolor.com"><img src="./assets/badges/studio.svg" alt="Analogous Colors Live Suite" /></a>
-  &nbsp;
-  <a href="https://github.com/AnalogousColors"><img src="./assets/badges/org.svg" alt="AnalogousColors GitHub Organization" /></a>
+  <a href="https://www.linkedin.com/in/sudarshanx/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/linkedin.svg"><img src="./assets/badges/linkedin-light.svg" alt="LinkedIn — Sudarshan Anand" /></picture></a>&nbsp;<a href="https://x.com/Sudarshan_X"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/x.svg"><img src="./assets/badges/x-light.svg" alt="X — @Sudarshan_X" /></picture></a>&nbsp;<a href="https://analogouscolor.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/studio.svg"><img src="./assets/badges/studio-light.svg" alt="Analogous Colors Live Suite" /></picture></a>&nbsp;<a href="https://github.com/AnalogousColors"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/org.svg"><img src="./assets/badges/org-light.svg" alt="AnalogousColors GitHub Organization" /></picture></a>
 </p>
 
 <p>
@@ -31,27 +25,11 @@
 ### 3D Motion Core &amp; Live Edge Mascot
 
 <div align="center">
-<table>
-  <tr>
-    <td align="center" width="54%">
-      <a href="https://analogouscolor.com/color-wheel-pro">
-        <img src="./assets/neural-prism-3d.gif" alt="3D Rotating OKLCH Neural Prism Motion Graphic" width="430" />
-      </a>
-      <br />
-      <sub><strong>3D Isometric Neural Prism</strong> &mdash; real-time 3D projection &amp; OKLCH orbital field</sub>
-    </td>
-    <td align="center" width="46%">
-      <a href="https://analogouscolor.com/badge-studio#chromasprites-studio">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://analogouscolor.com/api/badge/sprite.svg?sprite=fox&colors=6366F1-8B5CF6-0EA5E9-10B981-09090B&layout=card&theme=dark">
-          <img alt="Live ChromaSprite Companion served from analogouscolor.com Edge API" src="https://analogouscolor.com/api/badge/sprite.svg?sprite=fox&colors=6366F1-8B5CF6-0EA5E9-10B981-FBFBFA&layout=card&theme=light" width="320" />
-        </picture>
-      </a>
-      <br />
-      <sub><strong>Live Edge Companion</strong> &mdash; rendered dynamically via <a href="https://github.com/AnalogousColors/chromasprites-svg"><code>chromasprites-svg</code></a></sub>
-    </td>
-  </tr>
-</table>
+  <a href="https://analogouscolor.com/color-wheel-pro"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neural-prism-3d.gif"><img src="./assets/neural-prism-3d-light.gif" alt="3D Rotating OKLCH Neural Prism Motion Graphic" width="380" /></picture></a>
+  &nbsp;&nbsp;
+  <a href="https://analogouscolor.com/badge-studio#chromasprites-studio"><picture><source media="(prefers-color-scheme: dark)" srcset="https://analogouscolor.com/api/badge/sprite.svg?sprite=fox&colors=6366F1-8B5CF6-0EA5E9-10B981-E4E4E7&layout=card&theme=dark"><img alt="Live ChromaSprite Companion served from analogouscolor.com Edge API" src="https://analogouscolor.com/api/badge/sprite.svg?sprite=fox&colors=6366F1-8B5CF6-0EA5E9-10B981-18181B&layout=card&theme=light" width="316" /></picture></a>
+  <br /><br />
+  <sub>Left: <strong>3D Isometric Neural Prism</strong> (real-time 3D projection) &bull; Right: <strong>Live ChromaSprite</strong> served dynamically from <a href="https://analogouscolor.com/badge-studio"><code>analogouscolor.com</code></a> via <a href="https://github.com/AnalogousColors/chromasprites-svg"><code>chromasprites-svg</code></a>.</sub>
 </div>
 
 ---
@@ -81,7 +59,10 @@
 </div>
 
 <div align="center">
-  <img src="./assets/harmonic-wave-3d.gif" alt="3D OKLCH Harmonic Wave Field" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/harmonic-wave-3d.gif">
+    <img src="./assets/harmonic-wave-3d-light.gif" alt="3D OKLCH Harmonic Wave Field" width="100%" />
+  </picture>
 </div>
 
 ---
@@ -96,7 +77,19 @@ Click any mood below to launch the **Live 36-UI Visualizer** on `analogouscolor.
 
 ---
 
-### Complete Tech Stack (Verified Across GitHub &amp; LinkedIn)
+### Complete Tech Stack &amp; Engineering Matrix
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-matrix-dark.svg">
+    <img alt="Complete Engineering Matrix across Languages, Local/Edge AI, Color Science, 2D/3D Motion & Infra" src="./assets/tech-matrix-light.svg" width="100%">
+  </picture>
+</div>
+
+<details>
+<summary><strong>View full 53-skill text index (LinkedIn + Codebase)</strong></summary>
+
+<br />
 
 | Domain | Technologies, Frameworks &amp; Tools |
 | :--- | :--- |
@@ -106,12 +99,7 @@ Click any mood below to launch the **Live 36-UI Visualizer** on `analogouscolor.
 | **Design, 2D/3D &amp; Motion** | `Figma` &bull; `Adobe Illustrator` &bull; `After Effects` &bull; `Premiere Pro` &bull; `Blender 3D` &bull; `Motion Graphics` &bull; `Generative Design` &bull; `OKLCH` &bull; `APCA-W3` &bull; `W3C DTCG` |
 | **Analytics &amp; Product** | `EDA` &bull; `Microsoft Power BI` &bull; `Tableau` &bull; `Design Thinking` &bull; `Prototyping` &bull; `Product Design` |
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-matrix-dark.svg">
-    <img alt="Verified Engineering Matrix across Full-Stack, Edge AI, Color Science, Motion & Web3" src="./assets/tech-matrix-light.svg" width="100%">
-  </picture>
-</div>
+</details>
 
 ---
 
@@ -157,10 +145,10 @@ Click any mood below to launch the **Live 36-UI Visualizer** on `analogouscolor.
 ### Automated Org &amp; Repo Pulse
 
 <!-- PULSE:START -->
-| Scope | Public Repos | Recent Activity |
-| :--- | :--- | :--- |
-| **Personal (`@SudarshanAnand`)** | [`analogouscolors`](https://github.com/SudarshanAnand/analogouscolors) | Latest push across ecosystem: [`analogouscolors`](https://github.com/SudarshanAnand/analogouscolors) |
-| **Org (`@AnalogousColors`)** | [`chromatica-research`](https://github.com/AnalogousColors/chromatica-research), [`figma-variables-studio`](https://github.com/AnalogousColors/figma-variables-studio), [`chromasprites-svg`](https://github.com/AnalogousColors/chromasprites-svg), [`dtcg-tailwind-exporter`](https://github.com/AnalogousColors/dtcg-tailwind-exporter), [`apca-oklch-metrology`](https://github.com/AnalogousColors/apca-oklch-metrology), [`.github`](https://github.com/AnalogousColors/.github) | Total public stars: **1** &bull; Synced `2026-12-07` |
+| Scope | Public Repositories &amp; Live Telemetry |
+| :--- | :--- |
+| **Personal (`@SudarshanAnand`)** | [<code>analogouscolors</code>](https://github.com/SudarshanAnand/analogouscolors) &bull; [<code>SudarshanAnand</code>](https://github.com/SudarshanAnand/SudarshanAnand) &mdash; Latest push: [`analogouscolors`](https://github.com/SudarshanAnand/analogouscolors) |
+| **Org (`@AnalogousColors`)** | [<code>chromatica&#8209;research</code>](https://github.com/AnalogousColors/chromatica-research) &bull; [<code>figma&#8209;variables&#8209;studio</code>](https://github.com/AnalogousColors/figma-variables-studio) &bull; [<code>chromasprites&#8209;svg</code>](https://github.com/AnalogousColors/chromasprites-svg) &bull; [<code>dtcg&#8209;tailwind&#8209;exporter</code>](https://github.com/AnalogousColors/dtcg-tailwind-exporter) &bull; [<code>apca&#8209;oklch&#8209;metrology</code>](https://github.com/AnalogousColors/apca-oklch-metrology) &bull; [<code>.github</code>](https://github.com/AnalogousColors/.github) &mdash; **1** stars &bull; Synced `2026-12-08` |
 <!-- PULSE:END -->
 
 <div align="center">

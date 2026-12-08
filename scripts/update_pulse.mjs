@@ -25,8 +25,8 @@ function formatRepoLinks(repos) {
     .filter((r) => !r.fork && !r.archived)
     .sort((a, b) => new Date(b.pushed_at).getTime() - new Date(a.pushed_at).getTime())
     .slice(0, 6)
-    .map((r) => `[\`${r.name}\`](${r.html_url})`)
-    .join(', ');
+    .map((r) => `[<code>${r.name.replace(/-/g, '&#8209;')}</code>](${r.html_url})`)
+    .join(' &bull; ');
 }
 
 async function main() {
@@ -43,10 +43,10 @@ async function main() {
   const timestamp = new Date().toISOString().slice(0, 10);
 
   const pulseTable = [
-    '| Scope | Public Repos | Recent Activity |',
-    '| :--- | :--- | :--- |',
-    `| **Personal (\`@SudarshanAnand\`)** | ${formatRepoLinks(userRepos) || '_None_'} | Latest push across ecosystem: [\`${latest?.name || 'analogouscolors'}\`](${latest?.html_url || 'https://github.com/SudarshanAnand'}) |`,
-    `| **Org (\`@AnalogousColors\`)** | ${formatRepoLinks(orgRepos) || '_None_'} | Total public stars: **${totalStars}** &bull; Synced \`${timestamp}\` |`,
+    '| Scope | Public Repositories &amp; Live Telemetry |',
+    '| :--- | :--- |',
+    `| **Personal (\`@SudarshanAnand\`)** | ${formatRepoLinks(userRepos) || '_None_'} &mdash; Latest push: [\`${latest?.name || 'analogouscolors'}\`](${latest?.html_url || 'https://github.com/SudarshanAnand'}) |`,
+    `| **Org (\`@AnalogousColors\`)** | ${formatRepoLinks(orgRepos) || '_None_'} &mdash; **${totalStars}** stars &bull; Synced \`${timestamp}\` |`,
   ].join('\n');
 
   const readme = await fs.readFile(README_PATH, 'utf8');
