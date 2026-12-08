@@ -91,25 +91,7 @@
 Click any mood below to launch the **Live 36-UI Visualizer** on `analogouscolor.com` preloaded with that exact perceptual palette:
 
 <div align="center">
-  <a href="https://analogouscolor.com/visualizer?colors=09090b,6366f1,8b5cf6,0ea5e9,e4e4e7">
-    <img src="./assets/moods/cyber-obsidian.svg" alt="Launch Cyber Obsidian Palette" />
-  </a>
-  &nbsp;
-  <a href="https://analogouscolor.com/visualizer?colors=fbfbfa,2d2b28,d97706,6366f1,f4f4f2">
-    <img src="./assets/moods/editorial-paper.svg" alt="Launch Editorial Paper Palette" />
-  </a>
-  &nbsp;
-  <a href="https://analogouscolor.com/visualizer?colors=090d16,10b981,06b6d4,34d399,e2e8f0">
-    <img src="./assets/moods/bio-luminescent.svg" alt="Launch Bio-Luminescent Palette" />
-  </a>
-  &nbsp;
-  <a href="https://analogouscolor.com/visualizer?colors=fafaf9,18181b,ef4444,f59e0b,2563eb">
-    <img src="./assets/moods/bauhaus.svg" alt="Launch Bauhaus Primary Palette" />
-  </a>
-  &nbsp;
-  <a href="https://analogouscolor.com/visualizer?colors=0f0720,ec4899,a855f7,4f46e5,f5f3ff">
-    <img src="./assets/moods/neural-violet.svg" alt="Launch Neural Violet Palette" />
-  </a>
+  <a href="https://analogouscolor.com/visualizer?colors=09090b,6366f1,8b5cf6,0ea5e9,e4e4e7"><img src="./assets/moods/cyber-obsidian.svg" alt="Launch Cyber Obsidian Palette" /></a>&nbsp;<a href="https://analogouscolor.com/visualizer?colors=fbfbfa,2d2b28,d97706,6366f1,f4f4f2"><img src="./assets/moods/editorial-paper.svg" alt="Launch Editorial Paper Palette" /></a>&nbsp;<a href="https://analogouscolor.com/visualizer?colors=090d16,10b981,06b6d4,34d399,e2e8f0"><img src="./assets/moods/bio-luminescent.svg" alt="Launch Bio-Luminescent Palette" /></a>&nbsp;<a href="https://analogouscolor.com/visualizer?colors=fafaf9,18181b,ef4444,f59e0b,2563eb"><img src="./assets/moods/bauhaus.svg" alt="Launch Bauhaus Primary Palette" /></a>&nbsp;<a href="https://analogouscolor.com/visualizer?colors=0f0720,ec4899,a855f7,4f46e5,f5f3ff"><img src="./assets/moods/neural-violet.svg" alt="Launch Neural Violet Palette" /></a>
 </div>
 
 ---
