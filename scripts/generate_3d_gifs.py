@@ -230,10 +230,10 @@ def generate_neural_prism_gif(theme: str = "dark") -> Path:
         ]):
             ring_pts = [[rad * math.cos((k / 72.0) * 2.0 * math.pi), 0.0, rad * math.sin((k / 72.0) * 2.0 * math.pi)] for k in range(72)]
             ring_arr = np.array(ring_pts) @ rot_xyz(tilt_x, t * (1 if ring_idx == 0 else -1), tilt_z).T
-            r2d, rz = project(ring_arr, W, H, fov=310.0, dist=4.8)
+            r2d, rz = project(ring_arr, W, H, fov=280.0, dist=4.9)
             for k in range(72):
                 k2 = (k + 1) % 72
-                depth_alpha = 0.25 if (rz[k] + rz[k2]) * 0.5 > 4.8 else 0.72
+                depth_alpha = 0.25 if (rz[k] + rz[k2]) * 0.5 > 4.9 else 0.72
                 if is_light:
                     c = tuple(int(250 * (1 - depth_alpha) + v * depth_alpha) for v in col[::-1])
                 else:
@@ -245,9 +245,9 @@ def generate_neural_prism_gif(theme: str = "dark") -> Path:
         R_outer = rot_xyz(0.32 * math.sin(t), t, 0.18 * math.cos(t))
         R_inner = rot_xyz(-t * 0.5, -t * 2.0, 0.4)
         v_rot = oct_v @ R_outer.T
-        v2d, vz = project(v_rot, W, H, fov=310.0, dist=4.8)
+        v2d, vz = project(v_rot, W, H, fov=280.0, dist=4.9)
         c_rot = cube_v @ R_inner.T
-        c2d, _ = project(c_rot, W, H, fov=310.0, dist=4.8)
+        c2d, _ = project(c_rot, W, H, fov=280.0, dist=4.9)
 
         face_list = []
         for i0, i1, i2, base_rgb in oct_faces:
@@ -290,29 +290,16 @@ def generate_neural_prism_gif(theme: str = "dark") -> Path:
         for idx, col in enumerate(orbit_colors):
             ang = t + (idx / len(orbit_colors)) * 2.0 * math.pi
             pt = np.array([[1.76 * math.cos(ang), 0.38 * math.sin(ang * 2.0), 1.76 * math.sin(ang)]])
-            p2d, pz = project(pt, W, H, fov=310.0, dist=4.8)
+            p2d, pz = project(pt, W, H, fov=280.0, dist=4.9)
             cx_i, cy_i = int(round(p2d[0, 0])), int(round(p2d[0, 1]))
-            rad_px = 5 if pz[0] < 4.8 else 4
+            rad_px = 5 if pz[0] < 4.9 else 4
             bgr = (col[2], col[1], col[0])
             if not is_light:
                 cv2.circle(canvas, (cx_i, cy_i), rad_px + 3, tuple(v // 3 for v in bgr), -1, cv2.LINE_AA)
             cv2.circle(canvas, (cx_i, cy_i), rad_px, bgr, -1, cv2.LINE_AA)
             cv2.circle(canvas, (cx_i - 1, cy_i - 1), max(1, rad_px // 3), (255, 255, 255), -1, cv2.LINE_AA)
 
-        if is_light:
-            cv2.rectangle(canvas, (12, 12), (206, 36), (255, 255, 255), -1)
-            cv2.rectangle(canvas, (12, 12), (206, 36), (212, 212, 216), 1)
-            cv2.circle(canvas, (25, 24), 4, (105, 150, 5), -1, cv2.LINE_AA)
-            cv2.putText(canvas, "3D OKLCH NEURAL PRISM", (36, 28), cv2.FONT_HERSHEY_SIMPLEX, 0.39, (40, 43, 45), 1, cv2.LINE_AA)
-            cv2.putText(canvas, "LOCAL AI  |  3D  |  APCA-W3", (14, H - 14), cv2.FONT_HERSHEY_SIMPLEX, 0.38, (82, 82, 91), 1, cv2.LINE_AA)
-            cv2.rectangle(canvas, (1, 1), (W - 2, H - 2), (212, 212, 216), 1)
-        else:
-            cv2.rectangle(canvas, (12, 12), (206, 36), (20, 20, 26), -1)
-            cv2.rectangle(canvas, (12, 12), (206, 36), (55, 55, 68), 1)
-            cv2.circle(canvas, (25, 24), 4, (129, 185, 16), -1, cv2.LINE_AA)
-            cv2.putText(canvas, "3D OKLCH NEURAL PRISM", (36, 28), cv2.FONT_HERSHEY_SIMPLEX, 0.39, (228, 228, 231), 1, cv2.LINE_AA)
-            cv2.putText(canvas, "LOCAL AI  |  3D  |  APCA-W3", (14, H - 14), cv2.FONT_HERSHEY_SIMPLEX, 0.38, (161, 161, 170), 1, cv2.LINE_AA)
-            cv2.rectangle(canvas, (1, 1), (W - 2, H - 2), (39, 39, 42), 1)
+        cv2.rectangle(canvas, (1, 1), (W - 2, H - 2), (212, 212, 216) if is_light else (39, 39, 42), 1)
 
         frames.append(cv2.cvtColor(canvas, cv2.COLOR_BGR2RGB))
 
