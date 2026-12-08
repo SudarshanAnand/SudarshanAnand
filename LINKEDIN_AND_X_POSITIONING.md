@@ -27,6 +27,8 @@ Built directly from your live **LinkedIn** (`linkedin.com/in/sudarshanx`), **X/T
 > Live Suite: https://analogouscolor.com
 > GitHub: https://github.com/SudarshanAnand
 > X: https://x.com/Sudarshan_X
+> Medium: https://medium.com/@sudarshan10
+> Substack: https://substack.com/@sudarshanx
 
 ### Experience Descriptions to Fill In
 * **Founder — Analogous Colors (Jun 2026 – Present)**

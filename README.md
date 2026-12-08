@@ -10,7 +10,7 @@
 <br /><br />
 
 <p>
-  <a href="https://www.linkedin.com/in/sudarshanx/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/linkedin.svg"><img src="./assets/badges/linkedin-light.svg" alt="LinkedIn — Sudarshan Anand" /></picture></a>&nbsp;<a href="https://x.com/Sudarshan_X"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/x.svg"><img src="./assets/badges/x-light.svg" alt="X — @Sudarshan_X" /></picture></a>&nbsp;<a href="https://analogouscolor.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/studio.svg"><img src="./assets/badges/studio-light.svg" alt="Analogous Colors Live Suite" /></picture></a>&nbsp;<a href="https://github.com/AnalogousColors"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/org.svg"><img src="./assets/badges/org-light.svg" alt="AnalogousColors GitHub Organization" /></picture></a>
+  <a href="https://www.linkedin.com/in/sudarshanx/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/linkedin.svg"><img src="./assets/badges/linkedin-light.svg" alt="LinkedIn — Sudarshan Anand" /></picture></a>&nbsp;<a href="https://x.com/Sudarshan_X"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/x.svg"><img src="./assets/badges/x-light.svg" alt="X — @Sudarshan_X" /></picture></a>&nbsp;<a href="https://analogouscolor.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/studio.svg"><img src="./assets/badges/studio-light.svg" alt="Analogous Colors Live Suite" /></picture></a>&nbsp;<a href="https://github.com/AnalogousColors"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/org.svg"><img src="./assets/badges/org-light.svg" alt="AnalogousColors GitHub Organization" /></picture></a>&nbsp;<a href="https://medium.com/@sudarshan10"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/medium.svg"><img src="./assets/badges/medium-light.svg" alt="Medium — @sudarshan10" /></picture></a>&nbsp;<a href="https://substack.com/@sudarshanx"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/substack.svg"><img src="./assets/badges/substack-light.svg" alt="Substack — @sudarshanx" /></picture></a>
 </p>
 
 <p>
@@ -29,7 +29,70 @@
   &nbsp;&nbsp;
   <a href="https://analogouscolor.com/badge-studio#chromasprites-studio"><picture><source media="(prefers-color-scheme: dark)" srcset="https://analogouscolor.com/api/badge/sprite.svg?sprite=fox&colors=6366F1-8B5CF6-0EA5E9-10B981-E4E4E7&layout=card&theme=dark"><img alt="Live ChromaSprite Companion served from analogouscolor.com Edge API" src="https://analogouscolor.com/api/badge/sprite.svg?sprite=fox&colors=6366F1-8B5CF6-0EA5E9-10B981-18181B&layout=card&theme=light" width="316" /></picture></a>
   <br /><br />
-  <sub>Left: <strong>3D Isometric Neural Prism</strong> (real-time 3D projection) &bull; Right: <strong>Live ChromaSprite</strong> served dynamically from <a href="https://analogouscolor.com/badge-studio"><code>analogouscolor.com</code></a> via <a href="https://github.com/AnalogousColors/chromasprites-svg"><code>chromasprites-svg</code></a>.</sub>
+  <sub><strong>3D Isometric Neural Prism</strong> (real-time 3D projection) &bull; <strong>Live ChromaSprite</strong> served dynamically from <a href="https://analogouscolor.com/badge-studio"><code>analogouscolor.com</code></a> via <a href="https://github.com/AnalogousColors/chromasprites-svg"><code>chromasprites-svg</code></a>.</sub>
+</div>
+
+---
+
+### Tech Stack
+
+#### Languages &amp; Databases
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQL" />
+</p>
+
+#### Local, Edge &amp; LLM Engineering
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/ONNX_Web-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX Runtime Web" />
+  <img src="https://img.shields.io/badge/Local_LLMs-18181B?style=for-the-badge&logo=ollama&logoColor=white" alt="Local LLMs" />
+  <img src="https://img.shields.io/badge/RAG-Vector_Retrieval-0EA5E9?style=for-the-badge&labelColor=18181B" alt="RAG" />
+  <img src="https://img.shields.io/badge/LLMOps-Deployment-4F46E5?style=for-the-badge&labelColor=18181B" alt="LLMOps" />
+  <img src="https://img.shields.io/badge/IS--Net-Alpha_Matting-10B981?style=for-the-badge&labelColor=18181B" alt="IS-Net" />
+  <img src="https://img.shields.io/badge/Kokoro-Neural_TTS-8B5CF6?style=for-the-badge&labelColor=18181B" alt="Kokoro TTS" />
+</p>
+
+#### Full-Stack, Cloud &amp; APIs
+<p>
+  <img src="https://img.shields.io/badge/Astro_7-BC52EE?style=for-the-badge&logo=astro&logoColor=white" alt="Astro 7" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Discord_API-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord API" />
+</p>
+
+#### Design, 2D/3D Motion &amp; Analytics
+<p>
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+  <img src="https://img.shields.io/badge/Blender_3D-E87D0D?style=for-the-badge&logo=blender&logoColor=white" alt="Blender 3D" />
+  <img src="https://img.shields.io/badge/Adobe_Illustrator-FF9A00?style=for-the-badge&labelColor=330000" alt="Adobe Illustrator" />
+  <img src="https://img.shields.io/badge/After_Effects-9999FF?style=for-the-badge&labelColor=00005B" alt="After Effects" />
+  <img src="https://img.shields.io/badge/Premiere_Pro-9999FF?style=for-the-badge&labelColor=00005B" alt="Premiere Pro" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&labelColor=18181B" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&labelColor=18181B" alt="Tableau" />
+  <img src="https://img.shields.io/badge/OKLCH-APCA_W3-10B981?style=for-the-badge&labelColor=18181B" alt="OKLCH APCA-W3" />
+</p>
+
+---
+
+### GitHub Ecosystem Analytics
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics-dark.svg">
+    <img alt="Sudarshan Anand + AnalogousColors Live Ecosystem Analytics" src="./assets/analytics-light.svg" width="100%">
+  </picture>
 </div>
 
 ---
@@ -45,7 +108,7 @@
 | **2020 &ndash; 2024** | **Community Manager** &bull; Perpetual Exchange | 4 yrs 9 mos scaling decentralized perpetuals ecosystem operations, **Discord API** automation, analytics, and visual communication. |
 | **2020 &ndash; 2022** | **Early Multidisciplinary Roots** &bull; Graphics, Gaming &amp; Blockchain | Foundational tracks in **Graphics &amp; Gaming**, **Blockchain Technology**, and **Digital Marketing** before converging into AI systems engineering. |
 
-**Certifications &amp; Writing:** Design Thinking &amp; Innovation (**IIT Bombay**, Mar 2026) &bull; GenAI Powered Data Analytics (**Tata / Forage**, Jun 2026) &bull; Technical writing on [Medium](https://medium.com/p/nvidia-is-launching-new-arm-based-processors-for-windows-laptops-co-developed-with-mediatek-d996039fbb6d) covering on-device AI hardware &amp; local agents.
+**Certifications &amp; Writing:** Design Thinking &amp; Innovation (**IIT Bombay**, Mar 2026) &bull; GenAI Powered Data Analytics (**Tata / Forage**, Jun 2026) &bull; Technical essays on [Medium (`@sudarshan10`)](https://medium.com/@sudarshan10) &amp; [Substack (`@sudarshanx`)](https://substack.com/@sudarshanx).
 
 ---
 
@@ -74,32 +137,6 @@ Click any mood below to launch the **Live 36-UI Visualizer** on `analogouscolor.
 <div align="center">
   <a href="https://analogouscolor.com/visualizer?colors=09090b,6366f1,8b5cf6,0ea5e9,e4e4e7"><img src="./assets/moods/cyber-obsidian.svg" alt="Launch Cyber Obsidian Palette" /></a>&nbsp;<a href="https://analogouscolor.com/visualizer?colors=fbfbfa,2d2b28,d97706,6366f1,f4f4f2"><img src="./assets/moods/editorial-paper.svg" alt="Launch Editorial Paper Palette" /></a>&nbsp;<a href="https://analogouscolor.com/visualizer?colors=090d16,10b981,06b6d4,34d399,e2e8f0"><img src="./assets/moods/bio-luminescent.svg" alt="Launch Bio-Luminescent Palette" /></a>&nbsp;<a href="https://analogouscolor.com/visualizer?colors=fafaf9,18181b,ef4444,f59e0b,2563eb"><img src="./assets/moods/bauhaus.svg" alt="Launch Bauhaus Primary Palette" /></a>&nbsp;<a href="https://analogouscolor.com/visualizer?colors=0f0720,ec4899,a855f7,4f46e5,f5f3ff"><img src="./assets/moods/neural-violet.svg" alt="Launch Neural Violet Palette" /></a>
 </div>
-
----
-
-### Complete Tech Stack &amp; Engineering Matrix
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-matrix-dark.svg">
-    <img alt="Complete Engineering Matrix across Languages, Local/Edge AI, Color Science, 2D/3D Motion & Infra" src="./assets/tech-matrix-light.svg" width="100%">
-  </picture>
-</div>
-
-<details>
-<summary><strong>View full 53-skill text index (LinkedIn + Codebase)</strong></summary>
-
-<br />
-
-| Domain | Technologies, Frameworks &amp; Tools |
-| :--- | :--- |
-| **Languages &amp; Data** | `Python` &bull; `TypeScript` &bull; `JavaScript` &bull; `SQL` &bull; `HTML` &bull; `CSS` &bull; `PostgreSQL` |
-| **Local, Edge &amp; GenAI** | `PyTorch` &bull; `LangChain` &bull; `RAG` &bull; `Local LLMs` &bull; `LLMOps` &bull; `Deep Learning` &bull; `Neural Networks` &bull; `ONNX Runtime Web` &bull; `IS-Net` &bull; `Kokoro TTS` |
-| **Full-Stack &amp; Infra** | `Astro 7` &bull; `Node.js` &bull; `Tailwind CSS` &bull; `Cloudflare Workers` &bull; `Docker` &bull; `Git` &bull; `GitHub` &bull; `REST APIs` &bull; `Discord API` &bull; `Supabase` |
-| **Design, 2D/3D &amp; Motion** | `Figma` &bull; `Adobe Illustrator` &bull; `After Effects` &bull; `Premiere Pro` &bull; `Blender 3D` &bull; `Motion Graphics` &bull; `Generative Design` &bull; `OKLCH` &bull; `APCA-W3` &bull; `W3C DTCG` |
-| **Analytics &amp; Product** | `EDA` &bull; `Microsoft Power BI` &bull; `Tableau` &bull; `Design Thinking` &bull; `Prototyping` &bull; `Product Design` |
-
-</details>
 
 ---
 

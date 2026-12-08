@@ -1,5 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="122" height="32" viewBox="0 0 122 32" fill="none">
-  <rect width="122" height="32" rx="8" fill="#111116" stroke="#27272a"/>
-  <path d="M15 11v10M15 11a1.2 1.2 0 1 1 0-2.4 1.2 1.2 0 0 1 0 2.4zm5 10v-6.2a2.8 2.8 0 0 1 5.6 0V21m-5.6-4.2v4.2" stroke="#60a5fa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="35" y="20" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.2" font-weight="700">LinkedIn</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="32" viewBox="0 0 116 32" fill="none">
+  <rect width="116" height="32" rx="8" fill="#111116" stroke="#27272a"/>
+  <g transform="translate(10, 7)">
+    <rect width="18" height="18" rx="3.2" fill="#0A66C2"/>
+    <path fill="#ffffff" d="M5.2 7.2H3.1v6.9h2.1V7.2zm.15-2.15a1.22 1.22 0 1 0-2.44 0 1.22 1.22 0 0 0 2.44 0zM14.9 10.2c0-2.06-1.1-3.18-2.66-3.18-1.22 0-1.77.67-2.08 1.15V7.2H8.14c.03.6 0 6.9 0 6.9h2.02v-3.85c0-.21.02-.42.08-.57.16-.42.54-.85 1.18-.85.83 0 1.22.64 1.22 1.58v3.69h2.02V10.2h.24z"/>
+  </g>
+  <text x="36" y="20" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.2" font-weight="700">LinkedIn</text>
 </svg>
