@@ -176,8 +176,8 @@ function buildAnalyticsSvg(theme, metrics) {
   <rect x="28" y="24" width="1144" height="232" rx="18" fill="${card}" stroke="${cardBorder}" stroke-width="1.2"/>
 
   <!-- Header Row -->
-  <text x="56" y="64" fill="${titleCol}" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="800">@SudarshanAnand + @AnalogousColors</text>
-  <text x="480" y="64" fill="${muted}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">ECOSYSTEM VELOCITY &amp; REPOSITORY PULSE</text>
+  <text x="56" y="47" fill="${muted}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">ECOSYSTEM VELOCITY &amp; REPOSITORY PULSE</text>
+  <text x="56" y="72" fill="${titleCol}" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="800">@SudarshanAnand + @AnalogousColors</text>
 
   <g transform="translate(932, 41)">
     <rect width="212" height="30" rx="15" fill="${pillBg}" stroke="${cardBorder}"/>
@@ -194,7 +194,7 @@ function buildAnalyticsSvg(theme, metrics) {
     <text x="80" y="143">38+ Live Studios &amp; ${metrics.mitCount} MIT Open-Source Packages</text>
 
     <circle cx="64" cy="171" r="5" fill="#10B981"/>
-    <text x="80" y="176">${metrics.totalStars} Public Stars · ${metrics.codeKb} KB Indexed Code</text>
+    <text x="80" y="176">${metrics.totalStars} ${metrics.totalStars === 1 ? 'Public Star' : 'Public Stars'} · ${metrics.codeKb} KB Indexed Code</text>
 
     <circle cx="64" cy="204" r="5" fill="#A855F7"/>
     <text x="80" y="209">Joined GitHub ${metrics.accountYears} yrs ago · 5+ yrs Shipping</text>
