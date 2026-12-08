@@ -37,7 +37,7 @@
     <text x="80" y="143">38+ Live Studios &amp; 5 MIT Open-Source Packages</text>
 
     <circle cx="64" cy="171" r="5" fill="#10B981"/>
-    <text x="80" y="176">1 Public Star · 331 KB Indexed Code</text>
+    <text x="80" y="176">1 Public Star · 342 KB Indexed Code</text>
 
     <circle cx="64" cy="204" r="5" fill="#A855F7"/>
     <text x="80" y="209">Joined GitHub 3 yrs ago · 5+ yrs Shipping</text>
@@ -96,23 +96,23 @@
   <g>
     <rect x="640" y="342" width="12" height="12" rx="3" fill="#3178C6"/>
       <text x="660" y="352" fill="#e4e4e7" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="600">TypeScript</text>
-      <text x="846" y="352" text-anchor="end" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">46%</text>
+      <text x="846" y="352" text-anchor="end" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">45%</text>
       <rect x="640" y="370" width="12" height="12" rx="3" fill="#E34C26"/>
       <text x="660" y="380" fill="#e4e4e7" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="600">HTML</text>
-      <text x="846" y="380" text-anchor="end" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">38%</text>
+      <text x="846" y="380" text-anchor="end" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">37%</text>
       <rect x="640" y="398" width="12" height="12" rx="3" fill="#F1E05A"/>
       <text x="660" y="408" fill="#e4e4e7" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="600">JavaScript</text>
-      <text x="846" y="408" text-anchor="end" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">10%</text>
+      <text x="846" y="408" text-anchor="end" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">13%</text>
       <rect x="640" y="426" width="12" height="12" rx="3" fill="#3572A5"/>
       <text x="660" y="436" fill="#e4e4e7" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="600">Python</text>
-      <text x="846" y="436" text-anchor="end" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">5%</text>
+      <text x="846" y="436" text-anchor="end" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">4%</text>
       <rect x="640" y="454" width="12" height="12" rx="3" fill="#10B981"/>
       <text x="660" y="464" fill="#e4e4e7" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="600">Other</text>
       <text x="846" y="464" text-anchor="end" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">1%</text>
-    <path d="M 1008.54 467.16 A 62 62 0 0 0 990.00 346.00" fill="none" stroke="#3178C6" stroke-width="22" stroke-linecap="butt"/>
-      <path d="M 935.98 377.56 A 62 62 0 0 0 1005.42 468.05" fill="none" stroke="#E34C26" stroke-width="22" stroke-linecap="butt"/>
-      <path d="M 964.19 351.63 A 62 62 0 0 0 937.65 374.78" fill="none" stroke="#F1E05A" stroke-width="22" stroke-linecap="butt"/>
-      <path d="M 982.87 346.41 A 62 62 0 0 0 967.18 350.35" fill="none" stroke="#3572A5" stroke-width="22" stroke-linecap="butt"/>
+    <path d="M 1012.22 465.88 A 62 62 0 0 0 990.00 346.00" fill="none" stroke="#3178C6" stroke-width="22" stroke-linecap="butt"/>
+      <path d="M 932.60 384.57 A 62 62 0 0 0 1009.16 466.97" fill="none" stroke="#E34C26" stroke-width="22" stroke-linecap="butt"/>
+      <path d="M 967.78 350.12 A 62 62 0 0 0 933.90 381.60" fill="none" stroke="#F1E05A" stroke-width="22" stroke-linecap="butt"/>
+      <path d="M 982.87 346.41 A 62 62 0 0 0 970.84 349.03" fill="none" stroke="#3572A5" stroke-width="22" stroke-linecap="butt"/>
       <path d="M 988.27 346.02 A 62 62 0 0 0 986.11 346.12" fill="none" stroke="#10B981" stroke-width="22" stroke-linecap="butt"/>
     <text x="990" y="404" text-anchor="middle" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="800">5 LANGS</text>
     <text x="990" y="422" text-anchor="middle" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">PUBLIC REPOS</text>
